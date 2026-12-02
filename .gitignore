@@ -1,0 +1,15 @@
+# data and outputs are never committed
+data/
+inputs/
+public_subs/
+work*/
+*.csv
+*.npy
+*.npz
+*.zip
+*.log
+*.safetensors
+kaggle.json
+.env
+__pycache__/
+.ipynb_checkpoints/
